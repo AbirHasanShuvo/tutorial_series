@@ -20,7 +20,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
             Center(
               child: IconButton(
                 onPressed: () => context.push('/signup'),
-                icon: Icon(Icons.accessibility_new_sharp),
+                icon: Icon(Icons.arrow_forward),
               ),
             ),
           ],
